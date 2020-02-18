@@ -37,15 +37,3 @@ Use these commands to go, halt, resume, and release playback items not tied to b
 ||| 1 = button down | `/hog/hardware/pause/1/1` | pushes the halt button on master one |
 | Back Keys | `/hog/hardware/goback/master_number` | 0 = button up | `/hog/hardware/goback/1/0` releases the back button on master one |
 ||| 1 = button down | `/hog/hardware/goback/1/1` | pushes the back button on master one |
-
-# Feedback for Masters
-
-These are not commands that are sent. These are commands that the console sends.
-
-| Hog 4 OS | OSC Command Path | Data | Example |
-| --- | --- | --- | --- |
-| choose | `/hog/status/led/choose/master_number` | 0 = light is off, 1 = light is on | `/hog/status/led/choose/1/1` tells the listener the light is on |
-| go | `/hog/status/led/go/master_number` |
-| pause | `/hog/status/led/pause/master_number` |
-| back | `/hog/status/led/goback/master_number` |
-| flash | `/hog/status/flash/goback/master_number` |
