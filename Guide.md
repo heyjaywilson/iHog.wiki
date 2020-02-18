@@ -1,5 +1,3 @@
-# Guide
-
 # Playing Lists and Scenes
 
 ## Go Lists/Scenes
