@@ -1,6 +1,4 @@
-
-
-## Playback
+# Playback for Lists, Scenes, and Macros
 
 Use these commands to go, halt, resume, and release playback items not tied to buttons on the console.
 
@@ -18,14 +16,16 @@ Use these commands to go, halt, resume, and release playback items not tied to b
 |Halt macro | `/hog/playback/halt/2` | macro_number | `/hog/playback/halt/2/1` Halts Macro 1 |
 |Release macro | `/hog/playback/release/2` | macro_number | `/hog/playback/go/2/1` Releases Macro 1 |
 
-## Midi Note Mappings
+# Midi Note Mappings
 
 | Hog 4 OS | OSC Command Path | Data | Example |
 |----|----|----|----|
 | Midi note on | `/hog/midi/on/channel_number/note_number` | velocity | `/hog/on/midi/on/0/1/2` |
 | Midi note off | `/hog/midi/off/channel_number/note_number` | velocity | `/hog/off/midi/on/0/1/2` |
 
-## Hardware Mappings
+# Hardware Mappings
+
+## Playback Hardware
 
 | Hog 4 OS | OSC Command Path | Data | Example |
 |----|----|----|----|
