@@ -6,3 +6,4 @@ Use this wiki to get to the following resources for iHog.
     - [Mappings for Playback Commands](https://github.com/maeganjwilson/iHog/wiki/OSC-Playback-Commands)
     - [Mappings for Programming Commands](https://github.com/maeganjwilson/iHog/wiki/OSC-Programming-Commands)
     - [Mappings for MIDI](https://github.com/maeganjwilson/iHog/wiki/OSC-Midi-Commands)
+- Soft [Keys for consoles](https://github.com/maeganjwilson/iHog/wiki/soft-keys)
